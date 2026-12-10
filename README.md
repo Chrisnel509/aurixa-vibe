@@ -1,2 +1,2 @@
-# aurixa-vibe
-AURIXA VIBE - Global social network platform.
+htpp-aurixavibe-com 
+
